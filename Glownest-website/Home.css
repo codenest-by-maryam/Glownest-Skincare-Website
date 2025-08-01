@@ -1,0 +1,91 @@
+/* Header Begins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #D9A299;
+    width: 100%;
+    height: 100px;
+}
+
+nav.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 5px 50px;
+    height: 100%;
+}
+
+.logo img {
+    width: 105px;
+    height: auto;
+}
+
+.navigation ul{
+    display: flex;
+    gap: 45px;
+}
+.navigation li{
+    list-style: none;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    font-size: 17px;
+}
+.navigation li a{
+    text-decoration: none;
+    color: black;
+}
+.navigation li a:hover{
+    color:#c62982;
+    transition: 0.3s ease-out;
+    font-weight: bold;
+}
+
+div.icon{
+    font-size: 30px;
+    cursor: pointer;
+}
+.menu-toggle{
+   display: none; 
+   font-size: 28px;
+   cursor: pointer;
+}
+/* Header End */
+
+/* ========== MEDIA QUERIES ========== */
+@media (max-width:768px) {
+    .navigation ul{
+        display: none;
+        flex-direction: column;
+        background-color: #D9A299;
+        position: absolute;
+        top: 100px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+    }
+    .icon{
+        display: none;
+    }
+    .menu-toggle{
+        display: block;
+    }
+    .navigation ul.active {
+    display: flex;
+}
+}
+
+/* Herosection-Begins */
+.hero-section{
+    background-image: url(/Glownest-website/Glownest-images/hero-image.avif);
+    width: 100%;
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
